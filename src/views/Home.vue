@@ -35,6 +35,11 @@
             </b-card>
           </b-col>
         </b-row>
+        <b-row>
+          <b-col sm="12" md="6" offset-md="3">
+            <ZeroChartsCta class="mt-4" />
+          </b-col>
+        </b-row>
       </b-container>
     </div>
   </div>
@@ -46,6 +51,7 @@ import SettingsForm from '@/components/SettingsForm.vue';
 import UsersList from '@/components/UsersList.vue';
 import AddUser from '@/components/AddUser.vue';
 import Carousel from '@/components/Carousel.vue';
+import ZeroChartsCta from '@/components/ZeroChartsCta.vue';
 import * as moment from 'moment';
 import 'moment-timezone';
 import User from '@/charts/user';
@@ -57,6 +63,7 @@ import User from '@/charts/user';
     UsersList,
     AddUser,
     Carousel,
+    ZeroChartsCta,
   },
   computed: {
     theme() {

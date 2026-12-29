@@ -119,6 +119,12 @@ const en = {
         all_time: 'All Time',
         view_week: 'View Week',
     },
+    zerocharts: {
+        title: 'Meet ZeroCharts',
+        text: 'Your Last.fm weekly chart with settings saved to your account, week by week history, ' +
+        'certificates and images to share. You can start for free.',
+        button: 'Try ZeroCharts',
+    },
     blog: {
         first_stats_update: {
             title: 'First stats update',

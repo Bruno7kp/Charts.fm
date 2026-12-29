@@ -119,6 +119,12 @@ const pt = {
         all_time: 'Todos',
         view_week: 'Ver chart',
     },
+    zerocharts: {
+        title: 'Conheça o ZeroCharts',
+        text: 'Seu chart semanal do Last.fm com as configurações salvas na conta, histórico semana a semana, ' +
+        'certificados e imagens para compartilhar. Dá para começar de graça.',
+        button: 'Conhecer o ZeroCharts',
+    },
     blog: {
         first_stats_update: {
             title: 'Primeira atualização de estatísticas',

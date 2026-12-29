@@ -14,6 +14,7 @@
             id="chart">
             <ChartTable chart-type="week" :type="type" v-bind:user.sync="user" v-bind:loading.sync="loading" :theme="theme" />
           </b-card>
+          <ZeroChartsCta class="mb-4" />
         </b-col>
       </b-row>
       <b-row>
@@ -93,6 +94,7 @@ import SettingsTable from '@/components/SettingsTable.vue';
 import ChartTable from '@/components/ChartTable.vue';
 import { fixedStartDate, getWeeklyList } from '@/charts';
 import ShareModal from '@/components/ShareModal.vue';
+import ZeroChartsCta from '@/components/ZeroChartsCta.vue';
 
 export default Vue.extend({
   name: 'Week',
@@ -108,6 +110,7 @@ export default Vue.extend({
     ChartTable,
     SettingsTable,
     ShareModal,
+    ZeroChartsCta,
   },
   computed: {
     user: {
