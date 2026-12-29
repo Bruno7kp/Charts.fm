@@ -78,9 +78,8 @@
 import { Component, Prop, Vue } from 'vue-property-decorator';
 import { mapGetters } from 'vuex';
 import User from '@/charts/user';
-import {fixedStartDate, getWeeklyList, Week} from "@/charts";
 import draggable from "vuedraggable";
-import {moveItem} from "@/charts/helpers";
+import {fixedStartDate, getWeeklyList} from "@/charts/helpers";
 
 export default Vue.extend({
   name: 'UntieModal',

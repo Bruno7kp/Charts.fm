@@ -1,3 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# O Vite 7 exige Node 20.19 ou mais novo. O que está aqui vale mais que o painel da Netlify.
+[build.environment]
+  NODE_VERSION = "22"
+
     [[redirects]]
     from = "/weekly/*"
     to = "/index.html"

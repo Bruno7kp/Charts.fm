@@ -349,12 +349,12 @@
 <script lang="ts">
 import * as _ from 'lodash';
 import LastFm from '@/lastfm';
-import { User, fixedStartDate, Stats } from '@/charts';
+import { Stats } from '@/charts';
 import { mapGetters } from 'vuex';
 import { Component, Prop, Vue } from 'vue-property-decorator';
 import moment from 'moment';
 import 'moment-timezone';
-import {getUserChart, getUserChartList, getUserChartLength, getDropouts} from '@/charts/helpers';
+import {fixedStartDate, getUserChart, getUserChartList, getUserChartLength, getDropouts} from '@/charts/helpers';
 import UntieModal from "@/components/UntieModal.vue";
 
 let chartStats: any = {};

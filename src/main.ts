@@ -1,3 +1,6 @@
+// O Bootstrap vem antes de tudo: o Vite monta o CSS na ordem dos imports, e os estilos do site têm de vir depois.
+import 'bootstrap/dist/css/bootstrap.css';
+import 'bootstrap-vue/dist/bootstrap-vue.css';
 import Vue from 'vue';
 import router from './router';
 import _ from 'lodash-es';
@@ -19,10 +22,10 @@ import VueI18n from 'vue-i18n';
 import messages from './lang';
 
 import BootstrapVue from 'bootstrap-vue';
-import 'bootstrap/dist/css/bootstrap.css';
-import 'bootstrap-vue/dist/bootstrap-vue.css';
 import './assets/main.css';
 import Notifications from 'vue-notification';
+import VueScrollTo from 'vue-scrollto';
+import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 
 import App from './App.vue';
 
@@ -41,14 +44,9 @@ library.add(
   faChevronRight, faMusic, faCompactDisc, faAngleDoubleLeft, faAngleDoubleRight, faAngleRight, faAngleLeft, faShareAlt,
   faSync, faSun, faMoon, faCalendar, faEdit, faArrowsAltV, faBan, faLink);
 
-/* tslint:disable:no-var-requires */
-const fontawesome = require('@fortawesome/vue-fontawesome');
-Vue.component('font-awesome-icon', fontawesome.FontAwesomeIcon);
+Vue.component('font-awesome-icon', FontAwesomeIcon);
 
-// tslint:disable-next-line:no-var-requires
 //const Promised = require('vue-promised').default;
-// tslint:disable-next-line:no-var-requires
-const VueScrollTo = require('vue-scrollto');
 
 Vue.use(VueScrollTo, {
   duration: 1000,

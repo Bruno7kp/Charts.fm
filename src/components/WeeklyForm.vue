@@ -43,7 +43,6 @@ import * as _ from 'lodash';
 import moment from 'moment';
 import 'moment-timezone';
 import LastFm from '@/lastfm';
-import { User, fixedStartDate, Week } from '@/charts';
 import { mapGetters } from 'vuex';
 import { Component, Prop, Vue } from 'vue-property-decorator';
 
@@ -115,9 +114,3 @@ export default Vue.extend({
   },
 });
 </script>
-
-<style>
-.smaller {
-  font-size: 0.750em;
-}
-</style>

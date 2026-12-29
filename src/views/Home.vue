@@ -52,7 +52,7 @@ import UsersList from '@/components/UsersList.vue';
 import AddUser from '@/components/AddUser.vue';
 import Carousel from '@/components/Carousel.vue';
 import ZeroChartsCta from '@/components/ZeroChartsCta.vue';
-import * as moment from 'moment';
+import moment from 'moment';
 import 'moment-timezone';
 import User from '@/charts/user';
 

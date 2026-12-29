@@ -25,7 +25,8 @@
 <script lang="ts">
 import * as _ from 'lodash';
 import LastFm from '@/lastfm';
-import { User, fixedStartDate, getWeeklyList, Week } from '@/charts';
+import { Week } from '@/charts';
+import { fixedStartDate, getWeeklyList } from '@/charts/helpers';
 import { mapGetters } from 'vuex';
 import { Component, Prop, Vue } from 'vue-property-decorator';
 

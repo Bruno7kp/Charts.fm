@@ -34,7 +34,7 @@
 
 <script lang="ts">
 import { Component, Vue } from 'vue-property-decorator';
-import {fixedStartDate, getWeeklyList} from '@/charts';
+import {fixedStartDate, getWeeklyList} from '@/charts/helpers';
 import moment from "moment/moment";
 import LiveTable from "@/components/LiveTable.vue";
 

@@ -92,7 +92,7 @@ import WeeklyForm from '@/components/WeeklyForm.vue';
 import WeeklyWidget from '@/components/WeeklyWidget.vue';
 import SettingsTable from '@/components/SettingsTable.vue';
 import ChartTable from '@/components/ChartTable.vue';
-import { fixedStartDate, getWeeklyList } from '@/charts';
+import { fixedStartDate, getWeeklyList } from '@/charts/helpers';
 import ShareModal from '@/components/ShareModal.vue';
 import ZeroChartsCta from '@/components/ZeroChartsCta.vue';
 

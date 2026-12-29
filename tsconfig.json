@@ -15,8 +15,7 @@
     "baseUrl": ".",
     "types": [
       "node",
-      "mocha",
-      "chai"
+      "vite/client"
     ],
     "paths": {
       "@/*": [
