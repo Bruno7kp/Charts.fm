@@ -2,6 +2,7 @@ import Vue from 'vue';
 import router from './router';
 import _ from 'lodash-es';
 import './registerServiceWorker';
+import startAnalytics from './analytics';
 import appMutations from './mutations';
 import appGetters from './getters';
 import appActions from './actions';
@@ -47,8 +48,6 @@ Vue.component('font-awesome-icon', fontawesome.FontAwesomeIcon);
 // tslint:disable-next-line:no-var-requires
 //const Promised = require('vue-promised').default;
 // tslint:disable-next-line:no-var-requires
-const VueAnalytics = require('vue-analytics').default;
-// tslint:disable-next-line:no-var-requires
 const VueScrollTo = require('vue-scrollto');
 
 Vue.use(VueScrollTo, {
@@ -56,10 +55,6 @@ Vue.use(VueScrollTo, {
   easing: 'ease-in-out',
 });
 Vue.use(Vuex);
-Vue.use(VueAnalytics, {
-  id: 'UA-126624153-2',
-  router,
-});
 //Vue.component('Promised', Promised);
 Vue.use(Notifications);
 Vue.use(VueI18n);
@@ -152,4 +147,5 @@ async function initializeApp() {
   }).$mount('#app');
 }
 
+startAnalytics();
 initializeApp();
