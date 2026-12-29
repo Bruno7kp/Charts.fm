@@ -1,7 +1,7 @@
 const GA_ID = 'G-5TXJEXXJPD';
 
-// Só em produção. As trocas de página (router em history) são contadas pela
-// medição aprimorada do GA4, então não há page_view manual aqui.
+// Só em produção. As trocas de página (router em history) dependem da medição
+// aprimorada do GA4, ligada no fluxo de dados: não há page_view manual aqui.
 export default function startAnalytics() {
   if (process.env.NODE_ENV !== 'production') {
     return;
